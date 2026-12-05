@@ -47,7 +47,16 @@ window.LETTERS = {
   
   Yours, Truly
   Jolene`,
-  "2026-12-05": ``,
+  "2026-12-05": `Good morning my darling, hehe Brian Matthew it would be an absolute dream to wake up and spend an empty saturday with you. I am so looking forward to the day that I don't have to set my alarm and I can let you wake me up in the morning. I just imagine being woken up by you so very gently and with so much affection. You make me so excited for these small little moments, I can picture these moments and not from my imagination or random thinking but because you've shown me through your actions that this is the life I get to look forward to. There is a loveliness in being able to look forward to these things and so desire them, but also trust in God's timing for us. Submit to Him and He will make your paths straight, we trust in His timing and He will straighten the way for us with our families, amen. I'm currently in a sleepy haze as I write this but I will try my best. 
+  
+  Love does not delight in evil, but rejoices with the truth. 
+  
+  Okay, this one is a bit harder to apply, but I think I will still be able to write a good chunk. An interesting thing to consider is since this is what love is, the way you would put this into action is by finding joy in what is true and not things that are evil. When I think about Brian Matthew and the things He delights in, much of that is God, much of that is doing things for God and being in His presence. Some of what delights Brian Matthew other than that is God's people, his girlfriend, his family, youtube videos about ranking animals, reading storybooks, music and making music, learning interesting things. Brian Matthew delights in much, you would be able to see it on his face every sunday he plays keys for church, he's got this massive grin on his face. It's ridiculously adorable by the way, my favorite thing about being in sos is that it's part of my role to pay attention to the band (AKA you, watching you, watching you for the majority of the time). It's incredible that I have a foundation of knowledge of your heart, that I never doubt your intentions, I am never distrustful of your heart and your intentions. Thats what a heart that rejoices in truth offers, a love that is pure and provides safety. I trust your love for me is rooted in truth, not fleshly desires, not wicked thoughts, but the word of God. I love you so much. In a world where men drug their wives, abuse their partners, manipulate their girlfriends. Thank you for being the sweetie that folds me an adorable origami bear for no reason, and fills up my water bottle because you love me, and cleans my bag for me because you wanna help me, and is gentle with my heart. Rejoicing with truth also carries the weight of truth that is hard to accept. This you do incredibly well too, instead of shying away from the hard truths, you make it a point to talk about it. You are so willing to be corrected even when it is hard. Choosing to find joy in it, in the correction, in the humility. Hehe I love you so much. Thank you for not delighting in evil to the point where I have full trust in your boundaries and never have to worry about you going beyond that. Your obedience to God is this girl's dream. I trust you like no other Brian Matthew. I admire you like no other my love. I love you so very much. 
+  
+  Yours, Truly
+  Jolene
+  
+  `,
   "2026-12-06": ``,
   "2026-12-07": ``,
   "2026-12-08": ``,
