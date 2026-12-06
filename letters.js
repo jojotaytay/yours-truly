@@ -57,7 +57,15 @@ window.LETTERS = {
   Jolene
   
   `,
-  "2026-12-06": ``,
+  "2026-12-06": `Brian Matthew, tis I, your beloved girlfriend here to bestow onto you my love and my affection. See I've actually been thinking about it throughout the week, about going to church without you, and the one part that I like about it is people asking me where you are. I love love love being associated with you, and I love love love telling them I really miss you. Also, I really miss you Brian, I can't wait to see you and hug you again. See, when you were going a few days without shaving it helped me miss you less, but when you sent me that telebubble of your baby face... You have to come back soon please. Okay, well I have to get on with it because I have to sleep early today. 
+  
+  Today is: It always protects. 
+  
+  Love always protects. Your love is very protective, and not in a possessive way. Your love towards me demonstrates this so very well because the thing you protect is me. Specifically, you protect my heart, you protect my affection, you protect my excitement, you protect the special things about my personality, you protect my purity, you protect my capacity to love and to serve. Honestly, I cannot recall a moment where my heart has been deflated with you. It is in fact almost quite inevitable that in my relationships with the people in my life, that I love a little to hard, do a little too much, or get too excited for something. And consequently get my heart a bit deflated from that. But I cannot recall ever feeling that way with you. The little things I do not expect recognition for, you take time to celebrate my actions. My ideas, my thoughts, my weird little moments are all very protected with you. I find myself being very safe and very accepted without having to prove myself. Not having to be someone else or be a certain way but who I am and what makes Jolene very Jolene is very protected when she is with Brian Matthew. Thank you for that. In these letters I also wanted to include a part where I thanked you for your convictions and self control when it comes to the more intimate area of our relationship whether physical or emotional. Thank you for being protective of our relationship with the intention of stewarding it the way that God wants us to. I think at this point I'm just writing an essay "I Trust Brian Matthew with My Heart, Wholeheartedly, Here is Why." I trust that if I told you something bad happened to me you would be concerned, I trust that if something were to happen to my health you would be by my side in the hospital, I trust that if my heart was tender you would be patient and comfort me (like you did yesterday). I love you so very much Brian Matthew. Thank you for being loving in the best most incredible way I could ever imagine. 
+  Sleep well my love 
+  
+  Yours, Truly
+  Jolene`,
   "2026-12-07": ``,
   "2026-12-08": ``,
   "2026-12-09": ``,
