@@ -66,7 +66,14 @@ window.LETTERS = {
   
   Yours, Truly
   Jolene`,
-  "2026-12-07": ``,
+  "2026-12-07": `Love always trusts. 
+  
+  I'm skipping my usual ramble because of my early sleep time. Like I said yesterday these letters have just been me rambling about how much I trust your heart. But love trusts. The way that love operates is that it trusts. Thus, I love you more. Letter ends here. 
+  
+  Just kiddinggggg. That's an interesting thought right because I would more readily ascribe God to be trustworthy rather than trusting. Not because I question His character but more so I question our ability to do what is entrusted to us. Which I think, is exactly what God is getting at. Because He says "love always trusts," but what He is really saying is "Love unconditionally offers grace." Because if we learn anything from the human experience and from reading the bible, its that we are not to be trusted. It is that humans are not to be trusted with responsibilities and are not even worthy to worship God. We shouldn't trust anyone with our affection because the reality is that they will fail. The reality is that we are not trustworthy, but that is the very reason why love always trusts. Love trusts without being dependent on trustworthiness. Love trusts even when the person being offered this love deserves it the least. That is the graceful unconditional love God offers us. And it is a love that you extend towards me as well. Your affection has not been something that fluctuates from moment to moment. In our more trying moments I never question your affection for me. Even when you let me know I had annoyed you for an hour in a queue for steak- yes I took it a bit hard afterwards- but I never questioned that you still loved me. Stepping into this relationship you knew my past and yet you trusted me with your own heart. Thank you for your trust. Thank you for trusting me with your heart and your affection, and everything else you offer to me so freely. I hope to reflect that and love you with that same trust all the days of my life. Know that you have the trust of my heart, and that I will do my very best to be worthy of the trust you have bestowed unto me. I love you.
+  
+  Yours, Truly
+  Jolene`,
   "2026-12-08": ``,
   "2026-12-09": ``,
   "2026-12-10": ``,
