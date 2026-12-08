@@ -74,7 +74,14 @@ window.LETTERS = {
   
   Yours, Truly
   Jolene`,
-  "2026-12-08": ``,
+  "2026-12-08": `Love always hopes, wait am I a day behind? Wot? how did that happen thats so bad. Anyways, I love you I did not realize I was a day behind I am sorry. This will be short and sweet because I am already behind on my bed time. 
+  
+  Love always hopes.
+  
+  The love that we share is one of the most hopeful thing I have the joy of experiencing. Together we hope for many things, we have hope in Jesus and His coming again, we have hope that our families will be accepting of each other. We have hope in our future together and the life we will get to build together one day, all the small and all the big moments. I love hoping with you and I love knowing you hope for the same things I hope for and I love hoping for the same things you hope for. I think thats what its all about. Thank you for loving me in a way that makes me excited for everything to come. Thank you for chasing the same things as me and having that be aligned with God's heart too. That's the special thing about us. With God in this, with us submitting to God and Him making our paths straight we are not hoping from a wishful place. Instead, we are hoping from a place of trust in God. And that's so very beautiful, incredible, amazing, and everything else it could be. Good night Brian Matthew I love you so so very much. 
+  
+  Yours, Truly
+  Jolene`,
   "2026-12-09": ``,
   "2026-12-10": ``,
   "2026-12-11": ``,
