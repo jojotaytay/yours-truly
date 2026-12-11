@@ -82,7 +82,7 @@ window.LETTERS = {
   
   Yours, Truly
   Jolene`,
-  "2026-12-09": ``,
+  "2026-12-09": `Theres a new perspective on love always perseveres now. I have been thinking about this today because there are so many patients who seem to get better, then they start displaying maladaptive behaviors and it does feel incredibly difficult. Meditating on these different aspects of love has been so good for me through this posting. Earlier I was thinking and realized how easy it is to actually not `,
   "2026-12-10": ``,
   "2026-12-11": ``,
   "2026-12-12": ``,
